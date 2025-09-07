@@ -1,17 +1,171 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Idosos Online</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Idosos Online - Inclusão Digital</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      background: #f4fbf4;
+      color: #333;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-size: 20px;
+    }
+
+    header {
+      background: #19c463;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-family: cursive;
+      font-size: 50px;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      font-size: 1rem;
+    }
+
+    main {
+      flex: 1;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 40px;
+      background: 
+      border: 2px solid #19c463; /* borda verde escura */
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* sombra para destaque */
+    }
+
+    .hero img {
+      flex: 1;
+      max-width: 450px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h2 {
+      color: #147a3c;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 24px;
+      background: #19c463;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    }
+
+    .btn:hover {
+      background: #148a4c;
+      transform: translateY(-2px);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h3 {
+      color: #147a3c;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+    }
+
+    section p {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+      text-align: justify;
+    }
+
+    section .btn {
+      margin-top: 15px;
+      display: block;
+      text-align: center;
+      max-width: 200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      background: #147a3c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+  </style>
 </head>
 <body>
-    <h1>Workshop Inclusão Digital: Idosos Online</h1>
-    <main>
-            <p>Bem-vindos ao Idosos Online!
-    O Idosos Online é um projeto gratuito criado para promover a inclusão digital da terceira idade. Nosso objetivo é aproximar os idosos das tecnologias, oferecendo um ambiente de aprendizado simples, acolhedor e prático.
+  <header>
+    <h1>Idosos Online</h1>
+    <p>Inclusão Digital Gratuita para a Terceira Idade</p>
+  </header>
 
-    Por meio de workshops presenciais e online, ensinamos desde o uso básico de celulares e computadores até o acesso a redes sociais, aplicativos de mensagens e serviços digitais do dia a dia. Queremos mostrar que a tecnologia pode ser uma aliada para manter a autonomia, facilitar a comunicação com a família e abrir novas portas para o conhecimento e lazer.</p>
-    </main>
+  <main>
+    <div class="hero">
+      <div class="hero-text">
+        <h2>Aprenda a usar a tecnologia de forma simples</h2>
+        <p>O projeto <strong>Idosos Online</strong> é totalmente gratuito e busca aproximar a terceira idade do mundo digital. Através de workshops, ensinamos o uso de celulares, computadores, redes sociais e aplicativos do dia a dia.</p>
+        <a href="#" class="btn">Inscreva-se agora</a>
+      </div>
+      <img src="imagens/tiro-homem.jpg" alt="Jovem ajudando idoso com celular">
+    </div>
+
+    <section>
+      <h3>Conteúdos Abordados</h3>
+      <p>➡ <strong>Telemedicina:</strong> Agendamento de consultas, participação em teleconsultas e acesso a prontuários online, garantindo saúde e conveniência.</p>
+      <p>➡ <strong>Uber:</strong> Como pedir uma corrida, entender o preço e a segurança do trajeto, facilitando a locomoção urbana.</p>
+      <p>➡ <strong>Gov.br:</strong> Acessar serviços públicos digitais como comprovante de vida, aposentadoria e CNH digital, facilitando o dia a dia.</p>
+      <p>➡ <strong>WhatsApp:</strong> Envio de mensagens de texto, áudio, fotos e vídeos; chamadas de voz e vídeo com familiares e grupos, fortalecendo laços.</p>
+      <p>➡ <strong>Pix:</strong> Realizar pagamentos e transferências de forma instantânea e segura, simplificando transações financeiras.</p>
+      <p>➡ <strong>Entretenimento:</strong> Descobrir plataformas de vídeo (YouTube), música (Spotify), redes sociais básicas (Facebook e Instagram), e jogos que estimulam o cérebro.</p>
+    </section>
+
+    <section>
+      <h3>Parcerias</h3>
+      <p>Contamos com a colaboração de instituições e voluntários comprometidos em tornar a inclusão digital acessível a todos. Se deseja apoiar este projeto, entre em contato conosco!</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Idosos Online - Inclusão Digital para Todos
+  </footer>
 </body>
 </html>
