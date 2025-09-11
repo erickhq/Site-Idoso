@@ -3,169 +3,205 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Idosos Online - Inclusão Digital</title>
+  <title>Idosos Online - Workshop</title>
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1041/1041883.png">
+  <!-- Fonte estilizada -->
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
     body {
+      margin: 0;
       font-family: Verdana, Geneva, Tahoma, sans-serif;
-      background: #f4fbf4;
+      background-color: #FFFFFF;
       color: #333;
-      line-height: 1.6;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-      font-size: 20px;
+      line-height: 1.7;
     }
 
     header {
-      background: #19c463;
-      color: white;
-      padding: 20px;
+      background-color: #00E0B0;
       text-align: center;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 2.5rem 1rem;
     }
 
     header h1 {
-      font-family: cursive;
-      font-size: 50px;
-      margin-bottom: 5px;
+      margin: 0;
+      font-size: 4rem;
+      color: #000;
+      font-family: 'Times New Roman', Times, serif;
     }
 
-    header p {
-      font-size: 1rem;
+    header h2 {
+      margin: 0.5rem 0 0;
+      font-size: 1.5rem;
+      color: #000;
+      font-weight: normal;
     }
 
-    main {
-      flex: 1;
+    section {
+      padding: 3rem 1rem;
       max-width: 1000px;
-      margin: 30px auto;
-      padding: 20px;
+      margin: auto;
+      border-bottom: 1px solid #eee;
     }
 
-    .hero {
+    /* Título com estilo */
+    section h2 {
+      display: inline-block;
+      background-color: #00E0B0;
+      color: black;
+      font-family: 'Amatic SC', cursive;
+      font-size: 3rem;
+      padding: 0.3rem 1rem;
+      margin-bottom: 2rem;
+    }
+
+    /* Layout lado a lado - Para "Para quem é nosso projeto?" */
+    .projeto-container {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 40px;
-      background: 
-      border: 2px solid #19c463; /* borda verde escura */
-      border-radius: 15px;
-      padding: 20px;
-      box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* sombra para destaque */
+      gap: 2rem;
     }
 
-    .hero img {
-      flex: 1;
-      max-width: 450px;
-      width: 100%;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    }
-
-    .hero-text {
-      flex: 1;
-      min-width: 300px;
-    }
-
-    .hero-text h2 {
-      color: #147a3c;
-      margin-bottom: 15px;
-      font-size: 1.8rem;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 12px 24px;
-      background: #19c463;
-      color: white;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: bold;
-      transition: 0.3s;
-      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
-    }
-
-    .btn:hover {
-      background: #148a4c;
-      transform: translateY(-2px);
-    }
-
-    section {
-      margin-bottom: 40px;
-    }
-
-    section h3 {
-      color: #147a3c;
-      margin-bottom: 15px;
-      font-size: 1.5rem;
-    }
-
-    section p {
-      margin-bottom: 10px;
-      font-size: 1.05rem;
+    .projeto-texto {
+      flex: 1 1 55%;
       text-align: justify;
+      font-size: 1.15rem;
+      line-height: 1.8;
     }
 
-    section .btn {
-      margin-top: 15px;
-      display: block;
+    .projeto-imagem {
+      flex: 1 1 35%;
       text-align: center;
-      max-width: 200px;
-      margin-left: auto;
-      margin-right: auto;
+    }
+
+    .projeto-imagem img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .projeto-imagem img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Projeto Desenvolvido - Coluna direita verde */
+    .projeto-desenvolvido-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: stretch;
+      margin-top: 2rem;
+    }
+
+    .projeto-esquerda {
+      text-align: center;
+    }
+
+    .projeto-esquerda .subtitulo {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      font-family: "Courier New", monospace;
+    }
+
+    .projeto-esquerda img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .projeto-direita {
+      background-color: #00E0B0;
+      color: #000;
+      padding: 2rem;
+      border-radius: 12px 0 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      line-height: 1.8;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .projeto-direita:hover {
+      transform: translateY(-5px);
     }
 
     footer {
-      background: #147a3c;
-      color: white;
+      background-color: #f4f4f4;
       text-align: center;
-      padding: 15px;
-      margin-top: auto;
+      padding: 1.5rem;
+      font-size: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .projeto-container, .projeto-desenvolvido-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+      }
+
+      .projeto-texto, .projeto-direita, .projeto-esquerda, .projeto-imagem {
+        flex: 1 1 100%;
+      }
+
+      .projeto-direita {
+        border-radius: 12px;
+      }
+
+      section h2 {
+        font-size: 2.2rem;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      header h2 {
+        font-size: 1.3rem;
+      }
     }
   </style>
 </head>
 <body>
+
   <header>
-    <h1>Idosos Online</h1>
-    <p>Inclusão Digital Gratuita para a Terceira Idade</p>
+    <h1>Idosos Online!</h1>
+    <h2> <strong>Workshop de Inclusão Digital para Idosos</strong></h2>
   </header>
 
   <main>
-    <div class="hero">
-      <div class="hero-text">
-        <h2>Aprenda a usar a tecnologia de forma simples</h2>
-        <p>O projeto <strong>Idosos Online</strong> é totalmente gratuito e busca aproximar a terceira idade do mundo digital. Através de workshops, ensinamos o uso de celulares, computadores, redes sociais e aplicativos do dia a dia.</p>
-        <a href="#" class="btn">Inscreva-se agora</a>
+    <section>
+      <h2>Para quem é nosso projeto?</h2>
+      <div class="projeto-container">
+        <div class="projeto-texto">
+          <p>
+            Nosso workshop foi desenvolvido para idosos que enfrentam sentimentos de solidão, 
+            baixa autoestima ou até sintomas de depressão, por se sentirem dependentes de seus 
+            familiares nas atividades cotidianas.
+          </p>
+          <p>
+            Buscamos promover autonomia e valorização pessoal através da tecnologia, tornando o dia a dia mais independente e prazeroso.
+            Haverá parcerias com alunos de TI que auxiliarão os participantes a usar tecnologia de forma segura e eficiente.
+          </p>
+          
+        </div>
+        <div class="projeto-imagem">
+          <img src="imagens/idosa-celular.jpg" alt="Idosa usando celular">
+        </div>
       </div>
-      <img src="imagens/tiro-homem.jpg" alt="Jovem ajudando idoso com celular">
-    </div>
-
-    <section>
-      <h3>Conteúdos Abordados</h3>
-      <p>➡ <strong>Telemedicina:</strong> Agendamento de consultas, participação em teleconsultas e acesso a prontuários online, garantindo saúde e conveniência.</p>
-      <p>➡ <strong>Uber:</strong> Como pedir uma corrida, entender o preço e a segurança do trajeto, facilitando a locomoção urbana.</p>
-      <p>➡ <strong>Gov.br:</strong> Acessar serviços públicos digitais como comprovante de vida, aposentadoria e CNH digital, facilitando o dia a dia.</p>
-      <p>➡ <strong>WhatsApp:</strong> Envio de mensagens de texto, áudio, fotos e vídeos; chamadas de voz e vídeo com familiares e grupos, fortalecendo laços.</p>
-      <p>➡ <strong>Pix:</strong> Realizar pagamentos e transferências de forma instantânea e segura, simplificando transações financeiras.</p>
-      <p>➡ <strong>Entretenimento:</strong> Descobrir plataformas de vídeo (YouTube), música (Spotify), redes sociais básicas (Facebook e Instagram), e jogos que estimulam o cérebro.</p>
     </section>
 
-    <section>
-      <h3>Parcerias</h3>
-      <p>Contamos com a colaboração de instituições e voluntários comprometidos em tornar a inclusão digital acessível a todos. Se deseja apoiar este projeto, entre em contato conosco!</p>
-    </section>
   </main>
 
   <footer>
-    © 2025 Idosos Online - Inclusão Digital para Todos
+    &copy; 2025 Idosos Online - Todos os direitos reservados
   </footer>
+
 </body>
 </html>
